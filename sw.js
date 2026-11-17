@@ -1,4 +1,4 @@
-const CACHE_NAME = "control-laboral-v13-salary-selector";
+const CACHE_NAME = "control-laboral-v14-bruto-acumulado";
 const APP_SHELL = [
   "./",
   "./index.html",

@@ -78,6 +78,7 @@ function salary(){
     <div class="card metric"><div class="label">Neto ${months[m-1]} ${y}</div><div class="value">${current?money(Number(current.net)||0):'—'}</div><div class="sub">${current?'Nómina registrada':'Sin nómina registrada'}</div></div>
     <div class="card metric"><div class="label">Bruto ${months[m-1]} ${y}</div><div class="value">${current?money(Number(current.gross)||0):'—'}</div><div class="sub">${current?'Nómina registrada':'Sin nómina registrada'}</div></div>
     <div class="card metric"><div class="label">Neto acumulado</div><div class="value">${money(st.net)}</div><div class="sub">${st.count} nóminas registradas</div></div>
+    <div class="card metric"><div class="label">Bruto acumulado</div><div class="value">${money(st.gross)}</div><div class="sub">${st.count} nóminas registradas</div></div>
     <div class="card metric"><div class="label">Media neta mensual</div><div class="value">${st.count?money(st.avg):'—'}</div><div class="sub">Meses registrados</div></div>
   </div>
 
