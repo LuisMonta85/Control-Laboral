@@ -1,4 +1,4 @@
-const CACHE_NAME = "control-laboral-v19-navy-v7-1";
+const CACHE_NAME = "control-laboral-v20-navy-v8-ejercicios";
 const APP_SHELL = [
   "./",
   "./index.html",
