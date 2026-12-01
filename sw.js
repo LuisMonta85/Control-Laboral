@@ -1,4 +1,4 @@
-const CACHE_NAME = "control-laboral-v17-privacidad-salario";
+const CACHE_NAME = "control-laboral-v18-privacidad-solo-euros";
 const APP_SHELL = [
   "./",
   "./index.html",
