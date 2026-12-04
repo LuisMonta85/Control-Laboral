@@ -1,4 +1,4 @@
-const CACHE_NAME = "control-laboral-v21-navy-v8-1-config-anual";
+const CACHE_NAME = "control-laboral-v22-navy-v8-2-edicion-calendario";
 const APP_SHELL = [
   "./",
   "./index.html",
