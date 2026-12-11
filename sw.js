@@ -1,8 +1,10 @@
-const CACHE_NAME = "celcontrol-v25-navy-v8-4-logo-original";
+const CACHE_NAME = "celcontrol-v26-navy-v8-5-logo-visible";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./icon-192.png",
+  "./icon-512.png",
   "./icons/celcontrol-icon-192.png",
   "./icons/celcontrol-icon-512.png",
   "./celcontrol-icon-192.png",
