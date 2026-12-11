@@ -1,15 +1,25 @@
 {
-  "name": "Control Laboral",
-  "short_name": "Control Laboral",
-  "description": "Control de horas, vacaciones, asuntos propios, bote y noches.",
+  "name": "CelControl",
+  "short_name": "CelControl",
+  "description": "Control de horas, vacaciones, asuntos propios, bote, noches y nóminas.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f7fb",
-  "theme_color": "#4f46e5",
+  "background_color": "#081426",
+  "theme_color": "#081426",
   "lang": "es",
   "icons": [
-    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
