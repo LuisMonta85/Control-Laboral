@@ -1,10 +1,12 @@
-const CACHE_NAME = "celcontrol-v23-navy-v8-2-branding";
+const CACHE_NAME = "celcontrol-v25-navy-v8-4-logo-original";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/celcontrol-icon-192.png",
+  "./icons/celcontrol-icon-512.png",
+  "./celcontrol-icon-192.png",
+  "./celcontrol-icon-512.png"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(

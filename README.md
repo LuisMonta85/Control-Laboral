@@ -1,3 +1,3 @@
-# Control Laboral + Supabase
+CelControl V8.3 – identidad visual actualizada.
 
-Versión corregida: al iniciar sesión, Supabase es la fuente de verdad y la aplicación NO sube automáticamente los datos locales. Esto evita duplicados al abrir la aplicación.
+Sube el contenido de esta carpeta al repositorio manteniendo la estructura de carpetas.
